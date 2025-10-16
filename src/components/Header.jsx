@@ -4,10 +4,10 @@ import { navItems } from '../constant/data'
 import { RiCloseLine, RiMenuLine } from '@remixicon/react'
 
 const Header = () => {
-    const [isOpen, setIsOpen] = useState(true)
+    const [isOpen, setIsOpen] = useState(false)
 
     return (
-        <header className='p-4 flex justify-between items-center'>
+        <header className='p-4 flex justify-between items-center lg:px-20'>
             <img className='w-38' src='images/logo.png' alt="skill path platform's logo" />
 
             {/* mobile menu */}
@@ -18,7 +18,7 @@ const Header = () => {
                         <ul className='flex flex-col items-center gap-6'>
                             {
                                 navItems.map(item =>
-                                    <li>
+                                    <li key={item.id}>
                                         <a onClick={() => setIsOpen(false)} className='font-semibold text-lg hover:text-orange-50' href={item.href}>{item.label}</a>
                                     </li>
                                 )
