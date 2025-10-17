@@ -2,6 +2,7 @@ import Benefits from "./components/Benefits"
 import Courses from "./components/Courses"
 import Header from "./components/Header"
 import Hero from "./components/Hero"
+import Testimonials from "./components/Testimonials"
 
 const App = () => {
   return (
@@ -11,6 +12,7 @@ const App = () => {
         <Hero />
         <Benefits />
         <Courses />
+        <Testimonials />
       </main>
     </>
   )
