@@ -1,5 +1,6 @@
 import Benefits from "./components/Benefits"
 import Courses from "./components/Courses"
+import Footer from "./components/Footer"
 import FreqQuestions from "./components/FreqQuestions"
 import Header from "./components/Header"
 import Hero from "./components/Hero"
@@ -16,6 +17,7 @@ const App = () => {
         <Testimonials />
         <FreqQuestions />
       </main>
+      <Footer />
     </>
   )
 }
