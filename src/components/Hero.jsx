@@ -18,7 +18,7 @@ const Hero = () => {
                 <button className="secondary-btn md:max-w-84">View Pricing</button>
             </div>
             <div className="relative">
-                <Marquee pauseOnHover={true}>
+                <Marquee pauseOnHover={true} autoFill={true}>
                     <div className="flex gap-6 my-6 justify-center items-center">
                         {
                             heroLogos.map(logo =>
